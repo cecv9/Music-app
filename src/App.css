@@ -1,0 +1,18 @@
+:root{
+    --base-color:indigo;
+}
+
+.personal-background{
+    background-color: var(--base-color);
+}
+
+.personal-background-2{
+    background: url(https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXQyaTZiNjA3bWJ0N2xsaTB1cmZ1YmU4ZHcwcWFjeDRsYWxhcm5zOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/nkKjHc4qCrIeDRJirb/giphy.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+  transition: box-shadow 0.3s ease-in-out;
+}
